@@ -1,9 +1,9 @@
 {
   "repo": "https://github.com/tt-a1i/archify",
-  "ref": "v3.2.0",
-  "commit": "208acba8d412335185b2056fedf54b3405df43fb",
+  "ref": "v3.3.3",
+  "commit": "2e11f96b56e28ac7061cc82b4f9f7ba38bcbba4d",
   "path": "archify",
-  "tree": "39069dd190f574064fe410aa3af1b6dfd98a522c",
+  "tree": "5fc7ba05be780d094d6de89962a075d4f387ae69",
   "excluded": [
     "test"
   ]
