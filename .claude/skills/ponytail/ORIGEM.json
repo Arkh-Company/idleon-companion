@@ -1,9 +1,9 @@
 {
   "repo": "https://github.com/DietrichGebert/ponytail",
-  "ref": "v5.3.3",
-  "commit": "7801d061243d7b753bad0e0b3c057cd250b11755",
+  "ref": "v5.4.0",
+  "commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
   "path": "",
-  "tree": "f5b46ca29f49b07da6390dc57803d3d0e7856bad",
+  "tree": "95c7bc77e3b554d6e362e2093f7621f3275bf708",
   "excluded": [
     "assets",
     "benchmarks",

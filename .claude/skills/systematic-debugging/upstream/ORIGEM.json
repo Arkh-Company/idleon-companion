@@ -1,7 +1,7 @@
 {
   "repo": "https://github.com/obra/superpowers",
-  "ref": "v7.0.2",
-  "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "ref": "v7.1.0",
+  "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
   "path": "skills/systematic-debugging",
-  "tree": "774f23e27e35cb0a89ede39156e7b079fbb84190"
+  "tree": "3b1676fa82dd5df1bf484191646c6a80274ff1be"
 }
